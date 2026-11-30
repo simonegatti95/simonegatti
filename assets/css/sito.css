@@ -506,3 +506,79 @@ main>section{position:relative;z-index:1}
   .hero-right{grid-column:1;grid-row:3;justify-self:start;text-align:left;max-width:none;padding-bottom:28px}
   .hero-strip{grid-row:4}
 }
+
+/* ============ Tema giorno: dall'alba al tramonto lo sfondo diventa crema con la luce del sole e l'oro passa al verde.
+   tema.js mette data-tema="giorno" su <html>; di notte resta tutto com'è sopra.
+   Le parti sopra le foto (apertura, manifesto, Libra, corsa), gli ologrammi e il finale restano scuri. ============ */
+html[data-tema=giorno]{--g-fondo:#F4EDE0;--g-testo:#1F3A2D;--g-corpo:rgba(31,58,45,.8);--g-tenue:rgba(31,58,45,.58);--g-bordo:rgba(31,58,45,.14);
+  --g-acc:#3F6F55;--g-vetro:linear-gradient(135deg,rgba(255,255,255,.74),rgba(255,255,255,.42));--g-pulsante:linear-gradient(135deg,#3F6F55,#1F3A2D);
+  background:var(--g-fondo)}
+html[data-tema=giorno] body{color:var(--g-testo)}
+html[data-tema=giorno] .aurora{background:radial-gradient(120% 90% at 70% 0%,#FFF8EC 0%,#F3EADA 50%,#E8DCC4 100%)}
+html[data-tema=giorno] .aurora i:nth-child(1){background:radial-gradient(circle,rgba(240,190,110,.55),transparent 64%)}
+html[data-tema=giorno] .aurora i:nth-child(2){background:radial-gradient(circle,rgba(170,186,140,.5),transparent 64%)}
+html[data-tema=giorno] .aurora i:nth-child(3){background:radial-gradient(circle,rgba(140,182,152,.38),transparent 64%)}
+html[data-tema=giorno] .aurora i:nth-child(4){background:radial-gradient(circle,rgba(236,170,90,.4),transparent 64%)}
+html[data-tema=giorno] .grana{opacity:.05}
+
+/* testi: verde scuro, tranne dove stanno sopra le foto */
+html[data-tema=giorno] :is(h1,h2,h3,.grande,summary,.gesti-lista li,.address):not(:where(.hero,.manifesto,.libra,.corsa-apertura,.finale,.figura) *){color:var(--g-testo)}
+html[data-tema=giorno] :is(p,details p):not(:where(.hero,.manifesto,.libra,.corsa-apertura,.finale,.figura) *){color:var(--g-corpo)}
+html[data-tema=giorno] .eyebrow:not(:where(.manifesto,.libra,.corsa-apertura,.finale) *){color:var(--g-acc)}
+html[data-tema=giorno] :is(.grande span,footer,.zona-scheda .vuota,.zona-scheda .medico,.sette .nota,.indietro,.float small,.tappe button){color:var(--g-tenue)}
+html[data-tema=giorno] :is(.sicuro,.istruzioni,.gesto .perche,#spiego .prova,.strada li,.zona-scheda dd){color:var(--g-corpo)}
+html[data-tema=giorno] :is(.giorni li,.zone-lista button,.risposte button,.viste button,.pill.chiaro){color:var(--g-testo)}
+
+/* l'oro diventa verde */
+html[data-tema=giorno] :is(.zona-scheda dt,.gesto .n,.giorni span,#spiego .prova strong,#spiego .medico strong,.tag.scuro,.badge){color:var(--g-acc)}
+html[data-tema=giorno] .esito-lista{color:var(--g-acc)!important}
+html[data-tema=giorno] summary::after{color:var(--g-acc)}
+html[data-tema=giorno] :is(.zona-scheda .medico,.sicuro,#spiego .medico){border-left-color:var(--g-acc)}
+html[data-tema=giorno] .disegno *{stroke:var(--g-acc)}
+html[data-tema=giorno] .strada li::before,html[data-tema=giorno] .avanza i,html[data-tema=giorno] .gesti-passi i.fatto{background:var(--g-acc)}
+html[data-tema=giorno] .gesti-passi i,html[data-tema=giorno] .avanza{background:rgba(31,58,45,.12)}
+html[data-tema=giorno] .gesti-passi i.ora{background:linear-gradient(90deg,var(--g-acc) 50%,rgba(31,58,45,.12) 50%)}
+html[data-tema=giorno] .badge{background:rgba(63,111,85,.12)}
+html[data-tema=giorno] .tag.scuro{border-color:rgba(63,111,85,.4)}
+
+/* pulsanti pieni: verdi con la scritta crema (sopra le foto e nel finale restano oro) */
+html[data-tema=giorno] :is(.pill.verde,.pill.oro,.nav.chiara .pill,.tappe button[aria-selected=true],.zone-lista button[aria-pressed=true]):not(:where(.libra,.corsa-apertura,.finale) *){
+  background-image:radial-gradient(140px circle at var(--gx,-200px) var(--gy,-200px),rgba(255,255,255,.25),transparent 60%),var(--g-pulsante);
+  background-color:#1F3A2D;color:#F4EDE0;border-color:transparent}
+/* pulsanti leggeri */
+html[data-tema=giorno] :is(.zone-lista button,.risposte button,.viste button){border-color:rgba(31,58,45,.2);background:rgba(255,255,255,.55)}
+html[data-tema=giorno] :is(.zone-lista button,.pill.chiaro):hover{background:rgba(63,111,85,.1)}
+html[data-tema=giorno] :is(.risposte button,.viste button):hover{background:rgba(63,111,85,.12);border-color:var(--g-acc)}
+html[data-tema=giorno] .pill.chiaro{border-color:rgba(31,58,45,.3)}
+
+/* vetro chiaro per schede e riquadri */
+html[data-tema=giorno] :is(.tappe,.zona-scheda,.gesti-box,.giorni,.strada,.float){background:var(--g-vetro);border-color:rgba(31,58,45,.12);
+  box-shadow:0 24px 60px rgba(31,58,45,.12),inset 0 1px 0 rgba(255,255,255,.8);color:var(--g-testo)}
+html[data-tema=giorno] .float{background:rgba(251,247,240,.9)}
+html[data-tema=giorno] :is(details,details:last-child,.gesti-lista li,.gesti-lista li:last-child,.giorni li,.strada li){border-color:var(--g-bordo)}
+html[data-tema=giorno] .eyebrow::after{border-color:var(--g-bordo)}
+html[data-tema=giorno] :is(.chi figure img,.tappa-p img){box-shadow:0 30px 70px rgba(31,58,45,.22)}
+html[data-tema=giorno] .foto-gesto{border-color:rgba(31,58,45,.15);box-shadow:0 20px 50px rgba(31,58,45,.18)}
+
+/* la linea del percorso diventa verde */
+html[data-tema=giorno] .percorso-linea .traccia{stroke:rgba(31,58,45,.18)}
+html[data-tema=giorno] .percorso-linea .oro{stroke:var(--g-acc);filter:drop-shadow(0 0 6px rgba(63,111,85,.35))}
+html[data-tema=giorno] .percorso-linea circle{fill:var(--g-fondo);stroke:rgba(31,58,45,.3)}
+html[data-tema=giorno] .percorso-linea circle.accesa{fill:var(--g-acc);stroke:#CFE0D3;filter:drop-shadow(0 0 10px rgba(63,111,85,.6))}
+
+/* barra in vetro chiaro dopo l'apertura */
+html[data-tema=giorno] .nav.chiara{background-color:rgba(251,247,240,.82);color:var(--g-testo);border-color:rgba(31,58,45,.12);box-shadow:0 10px 30px rgba(31,58,45,.12)}
+html[data-tema=giorno] .nav.chiara .brand img{filter:none}
+
+/* il finale resta un blocco verde pieno, con l'oro */
+html[data-tema=giorno] .finale{background:radial-gradient(80% 90% at 50% 100%,rgba(214,168,118,.28),transparent 60%),var(--verde)}
+
+/* telefono: sotto il video i testi stanno sul crema */
+@media (max-aspect-ratio:1/1){
+  html[data-tema=giorno] .hero{background:var(--g-fondo);color:var(--g-testo)}
+  html[data-tema=giorno] .hero h1{color:var(--g-testo)}
+  html[data-tema=giorno] .hero-right p{color:var(--g-corpo)}
+  html[data-tema=giorno] .hero .tag{color:var(--g-testo);border-color:rgba(31,58,45,.3)}
+  html[data-tema=giorno] .hero-strip{border-top-color:rgba(31,58,45,.2)}
+  html[data-tema=giorno] .hero .pill.light{background:var(--g-pulsante);color:#F4EDE0}
+}
