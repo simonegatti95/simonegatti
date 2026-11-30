@@ -1,9 +1,9 @@
-/* Sito di Simone Gatti · impaginazione editoriale ispirata a Mindora, titoli serif con corsivo,
+/* Sito di Simone Gatti · impaginazione editoriale ispirata a Mindora, titoli in Darker Grotesque senza corsivi,
    la linea oro del percorso. Colori del brand: verde foresta, crema, oro. */
 :root{
   --verde:#1F3A2D;--verde2:#2E4F3E;--crema:#F2EADB;--crema2:#F8F4EC;--oro:#E3B074;
   --ink:#1A211D;--body:#4A524D;--label:#7A807B;--line:rgba(31,58,45,.14);
-  --serif:'DM Serif Display',Georgia,serif;--sans:'Hanken Grotesk',system-ui,sans-serif;
+  --titoli:'Darker Grotesque',system-ui,sans-serif;--sans:'Hanken Grotesk',system-ui,sans-serif;
   --r:22px;--ease:cubic-bezier(.2,.7,.3,1);
   --pad:clamp(20px,4.5vw,64px);
 }
@@ -12,10 +12,10 @@ html{scroll-behavior:smooth;scroll-padding-top:80px;background:#fff}
 body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em;line-height:1.08}
+h1,h2,h3{font-family:var(--titoli);font-weight:400;margin:0;letter-spacing:-.01em;line-height:1.08}
 h2{font-size:clamp(34px,4.4vw,58px);max-width:15ch}
 h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:14px}
-em{font-style:italic}
+em{font-style:normal}
 p{margin:0 0 14px;color:var(--body)}
 
 /* bottoni a pillola */
@@ -49,7 +49,7 @@ p{margin:0 0 14px;color:var(--body)}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::before{content:'';position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(20,32,25,.35) 0%,rgba(20,32,25,.05) 35%,rgba(20,32,25,.15) 60%,rgba(20,32,25,.6) 100%)}
-.hero-word{position:absolute;left:0;right:0;top:clamp(86px,12vh,130px);margin:0;text-align:center;font-family:var(--serif);
+.hero-word{position:absolute;left:0;right:0;top:clamp(86px,12vh,130px);margin:0;text-align:center;font-family:var(--titoli);
   font-size:clamp(40px,8vw,128px);line-height:.95;letter-spacing:-.02em;color:rgba(255,255,255,.95);z-index:-1;pointer-events:none}
 .hero-left{grid-column:1;grid-row:2;align-self:end;padding-bottom:36px}
 .hero-right{grid-column:2;grid-row:2;align-self:end;justify-self:end;max-width:360px;text-align:right;padding-bottom:40px}
@@ -84,7 +84,7 @@ p{margin:0 0 14px;color:var(--body)}
 .grande span{color:var(--label)}
 .chi-testo .pill{margin-top:10px}
 .float{position:absolute;background:#fff;border-radius:16px;padding:14px 20px;box-shadow:0 18px 40px rgba(0,0,0,.08);
-  font-family:var(--serif);font-size:24px;line-height:1.1;color:var(--ink)}
+  font-family:var(--titoli);font-size:24px;line-height:1.1;color:var(--ink)}
 .float small{display:block;font-family:var(--sans);font-size:13px;color:var(--label);margin-top:4px;max-width:180px;line-height:1.35}
 .float.top{top:-34px;left:24px}
 .float.side{top:28px;left:-40px}
@@ -98,7 +98,7 @@ p{margin:0 0 14px;color:var(--body)}
 .curva path{fill:none;stroke:var(--oro);stroke-width:2;stroke-dasharray:10 9;vector-effect:non-scaling-stroke;opacity:.9}
 .curva circle{fill:#fff;stroke:var(--oro);stroke-width:3}
 .manifesto-testo{max-width:900px}
-blockquote{margin:0 0 26px;font-family:var(--serif);font-size:clamp(32px,4.4vw,60px);line-height:1.12;color:#fff}
+blockquote{margin:0 0 26px;font-family:var(--titoli);font-size:clamp(32px,4.4vw,60px);line-height:1.12;color:#fff}
 .manifesto p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto}
 
 /* percorso: schede */
@@ -120,7 +120,7 @@ blockquote{margin:0 0 26px;font-family:var(--serif);font-size:clamp(32px,4.4vw,6
 .gesti h2{margin-bottom:22px}
 .badge{display:inline-block;margin-top:6px;padding:7px 14px;border-radius:999px;background:#E8F0C9;color:var(--verde);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .gesti-lista{list-style:none;margin:0;padding:0}
-.gesti-lista li{display:flex;gap:24px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);font-family:var(--serif);font-size:clamp(22px,2.2vw,30px);line-height:1.2}
+.gesti-lista li{display:flex;gap:24px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);font-family:var(--titoli);font-size:clamp(22px,2.2vw,30px);line-height:1.2}
 .gesti-lista li:last-child{border-bottom:1px solid var(--line)}
 .gesti-lista span{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--oro);letter-spacing:.1em}
 
@@ -141,7 +141,7 @@ blockquote{margin:0 0 26px;font-family:var(--serif);font-size:clamp(32px,4.4vw,6
 .faq{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(30px,6vw,90px)}
 details{border-top:1px solid var(--line)}
 details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;position:relative;padding:22px 44px 22px 0;font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.25}
+summary{cursor:pointer;list-style:none;position:relative;padding:22px 44px 22px 0;font-family:var(--titoli);font-size:clamp(21px,2vw,26px);line-height:1.25}
 summary::-webkit-details-marker{display:none}
 summary::after{content:'+';position:absolute;right:6px;top:18px;font-family:var(--sans);font-size:28px;color:var(--verde);transition:transform .3s var(--ease)}
 details[open] summary::after{transform:rotate(45deg)}
@@ -301,7 +301,7 @@ main>section{position:relative;z-index:1}
 
 /* ============ Ritocchi dalla skill frontend-design: meno "modello", più carattere ============ */
 /* etichette in minuscolo, niente maiuscole spaziate */
-.eyebrow{font-family:var(--serif);font-style:italic;font-size:21px;letter-spacing:0;text-transform:none;color:var(--oro)}
+.eyebrow{font-family:var(--titoli);font-style:italic;font-size:21px;letter-spacing:0;text-transform:none;color:var(--oro)}
 .eyebrow::before{display:none}
 .tag{text-transform:none;letter-spacing:.01em;font-size:15px;font-weight:500}
 .tag::before{content:none}
@@ -309,7 +309,7 @@ main>section{position:relative;z-index:1}
 .hero-strip{font-size:15px;font-weight:500}
 .nav nav a{font-size:15px}
 .tappe button{font-size:15px}
-.brand{text-transform:none;letter-spacing:0;font-family:var(--serif);font-weight:400;font-size:20px}
+.brand{text-transform:none;letter-spacing:0;font-family:var(--titoli);font-weight:400;font-size:20px}
 
 /* grana leggera sopra tutto, come carta o pellicola */
 .grana{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none;opacity:.07;mix-blend-mode:overlay}
@@ -352,7 +352,7 @@ main>section{position:relative;z-index:1}
 .zona-scheda .vuota{font-size:20px;color:rgba(237,227,200,.7);max-width:34ch}
 .zona-scheda h3{font-size:34px;margin-bottom:18px}
 .zona-scheda dl{margin:0 0 18px}
-.zona-scheda dt{font-family:var(--serif);font-style:italic;color:var(--oro);font-size:19px;margin-top:14px}
+.zona-scheda dt{font-family:var(--titoli);font-style:italic;color:var(--oro);font-size:19px;margin-top:14px}
 .zona-scheda dd{margin:4px 0 0;color:rgba(242,238,227,.88);font-size:18px;max-width:52ch}
 .zona-scheda .medico{font-size:15px;color:rgba(237,227,200,.6);border-left:2px solid var(--oro);padding-left:12px;margin:20px 0}
 .zona-scheda.entra{animation:entra .5s var(--ease)}
@@ -374,7 +374,7 @@ main>section{position:relative;z-index:1}
 .gesto .n{font-size:15px;color:var(--oro);margin-bottom:6px}
 .gesto h3{font-size:clamp(26px,2.4vw,32px);margin-bottom:12px}
 .gesto p{font-size:18px}
-.gesto .perche{font-family:var(--serif);font-style:italic;font-size:19px;color:rgba(237,227,200,.85)}
+.gesto .perche{font-family:var(--titoli);font-style:italic;font-size:19px;color:rgba(237,227,200,.85)}
 .risposte{display:grid;gap:10px;margin-top:22px}
 .risposte button{all:unset;cursor:pointer;box-sizing:border-box;width:100%;padding:17px 22px;border-radius:16px;font-size:18px;font-weight:500;color:var(--crema);
   border:1px solid rgba(237,227,200,.22);background:rgba(255,255,255,.05);transition:background .3s,border-color .3s,translate .35s var(--ease)}
@@ -455,7 +455,7 @@ main>section{position:relative;z-index:1}
 /* ============ Te lo spiego in 1 minuto ============ */
 #spiego details p{max-width:60ch}
 #spiego .prova{color:rgba(242,238,227,.9)}
-#spiego .prova strong,#spiego .medico strong{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--oro)}
+#spiego .prova strong,#spiego .medico strong{font-family:var(--titoli);font-style:italic;font-weight:400;color:var(--oro)}
 #spiego .medico{font-size:16px;border-left:2px solid var(--oro);padding-left:12px}
 #spiego details .pill{margin:6px 0 22px}
 
@@ -466,7 +466,7 @@ main>section{position:relative;z-index:1}
 .sette .nota{font-size:15px;color:rgba(237,227,200,.6);margin-top:16px}
 .giorni{list-style:none;margin:0;padding:clamp(20px,3vw,34px);border-radius:var(--r);background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03));
   border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-.giorni li{display:flex;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px solid rgba(237,227,200,.12);font-family:var(--serif);font-size:clamp(20px,1.9vw,25px);color:var(--crema)}
+.giorni li{display:flex;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px solid rgba(237,227,200,.12);font-family:var(--titoli);font-size:clamp(20px,1.9vw,25px);color:var(--crema)}
 .giorni li:last-child{border-bottom:0}
 .giorni span{flex:none;width:76px;font-family:var(--sans);font-size:14px;color:var(--oro)}
 @media (max-width:860px){.sette{grid-template-columns:1fr}}
@@ -632,3 +632,18 @@ body:has(.hero.chiaro) .nav:not(.chiara) .brand img{filter:none}
   .hero.chiaro .etichetta.e1{--x:12%;--y:50%}.hero.chiaro .etichetta.e2{--x:88%;--y:52%}
   .hero.chiaro .etichetta.e3{--x:84%;--y:72%}.hero.chiaro .etichetta.e4{--x:20%;--y:78%}
 }
+
+/* ============ Font dei titoli e di "Simone Gatti": Darker Grotesque, senza corsivi ============ */
+/* Darker Grotesque ha le minuscole piccole: font-size-adjust le porta all'altezza del font di prima,
+   così i titoli occupano lo stesso spazio e l'impaginazione non cambia */
+h1,h2,h3,.float,blockquote,.gesti-lista li,summary,.eyebrow,.brand,.zona-scheda dt,.gesto .perche,
+#spiego .prova strong,#spiego .medico strong,.giorni li{font-size-adjust:ex-height .48}
+h1,h2,h3,blockquote,summary,.gesti-lista li,.giorni li,.float{font-weight:500}
+/* la seconda parte del titolo: più leggera invece che in corsivo */
+:is(h1,h2,h3,blockquote,summary,.float) em{font-weight:300}
+/* "Simone Gatti" e le etichette sopra i titoli: maiuscole spaziate */
+.brand{font-weight:600;font-size:15px;letter-spacing:.22em;text-transform:uppercase}
+.eyebrow{font-style:normal;font-weight:600;font-size:14px;letter-spacing:.2em;text-transform:uppercase}
+.zona-scheda dt{font-style:normal;font-weight:600}
+.gesto .perche{font-style:normal;font-weight:400}
+#spiego .prova strong,#spiego .medico strong{font-style:normal;font-weight:600}
