@@ -647,3 +647,5 @@ h1,h2,h3,blockquote,summary,.gesti-lista li,.giorni li,.float{font-weight:500}
 .zona-scheda dt{font-style:normal;font-weight:600}
 .gesto .perche{font-style:normal;font-weight:400}
 #spiego .prova strong,#spiego .medico strong{font-style:normal;font-weight:600}
+/* apertura chiara su schermi poco larghi (iPad in orizzontale, 4:3): la persona resta al centro, tra il titolo e il paragrafo */
+@media (min-aspect-ratio:1/1) and (max-aspect-ratio:3/2){.hero.chiaro video.hero-bg{object-position:50% 50%}.hero.chiaro{--segni-x:50%}}
