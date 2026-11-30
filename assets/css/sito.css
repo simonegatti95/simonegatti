@@ -629,6 +629,6 @@ body:has(.hero.chiaro) .nav:not(.chiara) .brand img{filter:none}
   .hero.chiaro .hero-segni{--segni-y:48svh}
   /* sotto il video chiaro i testi stanno sul crema anche di notte, come se lo studio continuasse */
   .hero.chiaro{background:#F4EDE0}
-  .hero.chiaro .etichetta.e1{--x:12%;--y:50%}.hero.chiaro .etichetta.e2{--x:88%;--y:40%}
-  .hero.chiaro .etichetta.e3{--x:86%;--y:66%}.hero.chiaro .etichetta.e4{--x:20%;--y:76%}
+  .hero.chiaro .etichetta.e1{--x:12%;--y:50%}.hero.chiaro .etichetta.e2{--x:88%;--y:52%}
+  .hero.chiaro .etichetta.e3{--x:84%;--y:72%}.hero.chiaro .etichetta.e4{--x:20%;--y:78%}
 }
