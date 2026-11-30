@@ -12,6 +12,24 @@
       "inizio": "tools/generate/ap_inizio_donna/v2.jpg",
       "fine": "tools/generate/ap_fine_donna/v1.jpg",
       "prompt": "The woman jogs lightly across the meadow from left to right. Without stopping the flow, she slows down over two or three steps, plants her feet hip-width apart and sinks smoothly into a deep bodyweight squat while her arms rise forward to shoulder height. She holds the squat calmly and breathes. Running and squat are one fluid movement, not two separate actions."
+    },
+    {
+      "id": "ap_video_3",
+      "inizio": "tools/generate/ap3_inizio/v3.jpg",
+      "fine": "tools/generate/ap3_fine/v0.jpg",
+      "prompt": "Top-down view from a drone hovering perfectly still. The woman walks briskly and steadily from left to right along the dirt path and crosses the diagonal band of golden sunlight: as she steps into the light her figure and her long shadow glow warm, then she walks on to her position in the last frame. Natural walking pace, arms swinging, one continuous walk. The light band and the shadows of the trees do not move."
+    },
+    {
+      "id": "ap_video_4",
+      "inizio": "tools/generate/ap4_inizio/v0.jpg",
+      "fine": "tools/generate/ap4_fine/v0.jpg",
+      "prompt": "The woman rises from sitting on the floor to standing in one smooth, continuous, controlled movement, using the strength of her legs: she shifts her weight, comes onto one knee, plants a foot and stands up without pushing on the floor with her hands. Then she stands tall and still, calm, looking ahead. Slow, fluid, graceful, unhurried. Studio silence."
+    },
+    {
+      "id": "ap_video_4u",
+      "inizio": "tools/generate/ap4u_inizio/v2.jpg",
+      "fine": "tools/generate/ap4u_fine/v0.jpg",
+      "prompt": "Documentary realism, like real footage from a studio shoot: natural skin, natural weight and balance, real-world physics. The man rises from sitting on the floor to standing in one smooth, continuous, controlled movement, using the strength of his legs: he shifts his weight, comes onto one knee, plants a foot and stands up; a hand may touch the floor briefly, as a real person of his age would do. Then he stands tall and still, calm, looking ahead. Unhurried, fluid. Studio silence."
     }
   ]
 }

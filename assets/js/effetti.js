@@ -60,16 +60,17 @@
 
   /* ---------- 2. Apertura viva: lettere una per una ---------- */
   var parola = document.querySelector('.hero-word');
-  if (parola && !fermo) {
-    // ogni parola in un blocco che non si spezza, così gli spazi restano; le righe del <br> restano
+  if (parola) {
+    // ogni riga del <br> in un blocco (così l'apertura chiara può sfalsarle), ogni parola in un blocco che
+    // non si spezza, così gli spazi restano; le lettere una per una solo se le animazioni sono attive
     var n = 0;
     parola.innerHTML = parola.innerHTML.split(/<br\s*\/?>/i).map(function (riga) {
-      return riga.trim().split(/\s+/).map(function (p) {
-        return '<span class="w">' + p.split('').map(function (c) {
+      return '<span class="riga">' + riga.trim().split(/\s+/).map(function (p) {
+        return '<span class="w">' + (fermo ? p : p.split('').map(function (c) {
           return '<span class="l" style="animation-delay:' + (n++ * 45) + 'ms">' + c + '</span>';
-        }).join('') + '</span>';
-      }).join(' ');
-    }).join('<br>');
+        }).join('')) + '</span>';
+      }).join(' ') + '</span>';
+    }).join('');
   }
   var heroSez = document.querySelector('.hero'), heroBg = document.querySelector('.hero-bg'), heroTesti = document.querySelectorAll('.hero-left, .hero-right');
 
@@ -93,7 +94,8 @@
     }, { once: true });
     video.addEventListener('timeupdate', function () { if (video.currentTime >= soglia) pronto(); });
     video.addEventListener('ended', pronto);
-    video.addEventListener('error', pronto, true);
+    // anche un <source> che non vale per questo schermo manda "error": conta solo se non resta nessun video da caricare
+    video.addEventListener('error', function () { if (video.error || video.networkState === 3) pronto(); }, true);
   } else {
     pronto();
   }

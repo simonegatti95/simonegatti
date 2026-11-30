@@ -121,6 +121,51 @@
         "tools/generate/ap_inizio_donna/v2.jpg"
       ],
       "prompt": "Create ONE photorealistic cinematic frame, like a still from a premium outdoor fitness film shot on a cinema camera with natural light. Real person, real skin texture, natural proportions, not an illustration, not a 3D render. No text, no logos, no visible brand marks on clothes or shoes. Setting: a wide open meadow of fresh green grass in Tuscany in the early morning, soft warm low sun from the side, a light haze, gentle hills and distant mountains softly out of focus on the horizon. Colour grading: fresh greens, warm golden highlights, soft creamy whites, natural contrast. Camera: static, locked on a tripod at hip height, wide 16:9 frame, 35mm lens. The person is SMALL in the frame: the whole body takes only about 40% of the frame height, the feet are at about 88% from the top edge and the head at about 48% from the top edge. Everything above the head (the top half of the frame) is open sky and distant hills, free for a large title. The person is a fit, healthy woman about 40 years old, athletic but natural, dark hair in a low ponytail. She wears a long-sleeved fitted top in sage green, charcoal leggings, plain grey running shoes. The same person (see reference): identical face, hair, clothes, light, meadow, horizon and camera position. Now the person stands exactly in the horizontal centre of the frame, facing the camera, in a deep bodyweight squat: thighs just below parallel, heels flat on the grass, long straight back, chest up, both arms extended straight forward at shoulder height for balance, calm face, steady breathing. Same small size in the frame: whole body about 35% of the frame height, the top half of the frame is open sky above the head."
+    },
+    {
+      "id": "ap3_inizio",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "prompt": "Create ONE photorealistic cinematic frame shot from directly above: a top-down drone view, camera pointing straight down, like a still from a premium outdoor film shot on a cinema camera with fine film grain. Real person, natural proportions, not an illustration, not a 3D render. No text, no logos. Setting: a pale dirt path running horizontally across the frame through short grass in Tuscany, late afternoon. Strong chiaroscuro: about 70% of the frame is in deep, almost black shadow cast by tall trees outside the frame. Only ONE sharp diagonal band of direct warm golden sunlight, about a quarter of the frame wide, crosses the whole frame from bottom left to top right, cutting across the path in the middle. The edges of the light band are crisp. The top third of the frame is in deep shadow. Strictly overhead view, no horizon, no perspective. Colour grading: deep greens and near-black shadows, warm amber gold light. Wide 16:9 frame, camera static. The person is small in the frame, about one fifth of the frame height. The person is a fit, healthy woman about 58 years old, short silver-grey hair, natural and athletic, not a model. She wears a long-sleeved fitted top in sage green, charcoal trousers and plain grey walking shoes. Seen from directly above, she walks briskly from left to right along the path. She is in the left quarter of the frame, still in the cool shadow, about to step into the golden stripe of light, and her long shadow stretches on the ground beside her."
+    },
+    {
+      "id": "ap3_fine",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "rif": [
+        "tools/generate/ap3_inizio/v3.jpg"
+      ],
+      "prompt": "Create ONE photorealistic cinematic frame shot from directly above: a top-down drone view, camera pointing straight down, like a still from a premium outdoor film shot on a cinema camera with fine film grain. Real person, natural proportions, not an illustration, not a 3D render. No text, no logos. Setting: a pale dirt path running horizontally across the frame through short grass in Tuscany, late afternoon. Strong chiaroscuro: about 70% of the frame is in deep, almost black shadow cast by tall trees outside the frame. Only ONE sharp diagonal band of direct warm golden sunlight, about a quarter of the frame wide, crosses the whole frame from bottom left to top right, cutting across the path in the middle. The edges of the light band are crisp. The top third of the frame is in deep shadow. Strictly overhead view, no horizon, no perspective. Colour grading: deep greens and near-black shadows, warm amber gold light. Wide 16:9 frame, camera static. The person is small in the frame, about one fifth of the frame height. The person is a fit, healthy woman about 58 years old, short silver-grey hair, natural and athletic, not a model. She wears a long-sleeved fitted top in sage green, charcoal trousers and plain grey walking shoes. The same woman (see reference): identical clothes, ground, path, shadows, light and camera. Now she is in the right quarter of the frame: she has just crossed the stripe of golden light and walks on, her long shadow behind her. Same small size in the frame."
+    },
+    {
+      "id": "ap4_inizio",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "prompt": "Create ONE photorealistic editorial photograph in a minimal studio: seamless warm off-white, pale cream backdrop and floor (cyclorama), soft diffused daylight from the left, a gentle soft shadow on the floor. Real person, natural skin, natural proportions, not an illustration, not a 3D render. No text, no logos, no props. Wide 16:9 frame, camera static at hip height. The person is in the horizontal centre of the frame and small enough to leave wide empty space on the left and on the right, the whole body in frame with space above the head. The person is a fit, healthy woman about 58 years old, short silver-grey hair, natural and athletic, not a model. She wears a long-sleeved fitted top in light grey and dark grey trousers, barefoot. She is sitting on the floor on her side, legs folded to one side, one hand resting lightly on the floor next to her hip, calm face, about to get up."
+    },
+    {
+      "id": "ap4_fine",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "rif": [
+        "tools/generate/ap4_inizio/v0.jpg"
+      ],
+      "prompt": "Create ONE photorealistic editorial photograph in a minimal studio: seamless warm off-white, pale cream backdrop and floor (cyclorama), soft diffused daylight from the left, a gentle soft shadow on the floor. Real person, natural skin, natural proportions, not an illustration, not a 3D render. No text, no logos, no props. Wide 16:9 frame, camera static at hip height. The person is in the horizontal centre of the frame and small enough to leave wide empty space on the left and on the right, the whole body in frame with space above the head. The person is a fit, healthy woman about 58 years old, short silver-grey hair, natural and athletic, not a model. She wears a long-sleeved fitted top in light grey and dark grey trousers, barefoot. The same woman (see reference): identical face, hair, clothes, light, backdrop and camera. Now she stands tall in the centre of the frame, feet hip-width apart, arms relaxed at her sides, looking straight ahead with a calm, confident expression. Whole body in frame."
+    },
+    {
+      "id": "ap4u_inizio",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "prompt": "Create ONE photorealistic editorial photograph in a minimal studio: seamless warm off-white, pale cream backdrop and floor (cyclorama), soft diffused daylight from the left, a gentle soft shadow on the floor. Real person, natural skin, natural proportions, not an illustration, not a 3D render. No text, no logos, no props. Wide 16:9 frame, camera static at hip height. WIDE SHOT from about 6 metres away with a 35mm lens: the person is SMALL in the frame. Sitting, he occupies only the lower central part of the frame, about one third of the frame height; standing, his whole body is about 70% of the frame height with clear space above his head. Wide empty backdrop on the left and on the right. Documentary realism: real skin texture with pores and fine wrinkles, natural imperfections, light film grain, like a real photo from a professional studio shoot, not airbrushed. The person is a fit, healthy man about 58 years old, short grey hair and a short grey beard, natural and athletic, not a model. He wears a long-sleeved fitted top in light grey and dark grey trousers, barefoot. He is sitting on the floor on his side, legs folded to one side, one hand resting lightly on the floor next to his hip, calm face, about to get up."
+    },
+    {
+      "id": "ap4u_fine",
+      "aspect": "16:9",
+      "senza_comune": true,
+      "rif": [
+        "tools/generate/ap4u_inizio/v2.jpg"
+      ],
+      "prompt": "Create ONE photorealistic editorial photograph in a minimal studio: seamless warm off-white, pale cream backdrop and floor (cyclorama), soft diffused daylight from the left, a gentle soft shadow on the floor. Real person, natural skin, natural proportions, not an illustration, not a 3D render. No text, no logos, no props. Wide 16:9 frame, camera static at hip height. WIDE SHOT from about 6 metres away with a 35mm lens: the person is SMALL in the frame. Sitting, he occupies only the lower central part of the frame, about one third of the frame height; standing, his whole body is about 70% of the frame height with clear space above his head. Wide empty backdrop on the left and on the right. Documentary realism: real skin texture with pores and fine wrinkles, natural imperfections, light film grain, like a real photo from a professional studio shoot, not airbrushed. The person is a fit, healthy man about 58 years old, short grey hair and a short grey beard, natural and athletic, not a model. He wears a long-sleeved fitted top in light grey and dark grey trousers, barefoot. The same man (see reference): identical face, hair, beard, clothes, light, backdrop and camera. Now he stands tall in the centre of the frame, feet hip-width apart, arms relaxed at his sides, looking straight ahead with a calm, confident expression. Whole body in frame."
     }
   ]
 }

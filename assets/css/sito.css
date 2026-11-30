@@ -582,3 +582,53 @@ html[data-tema=giorno] .finale{background:radial-gradient(80% 90% at 50% 100%,rg
   html[data-tema=giorno] .hero-strip{border-top-color:rgba(31,58,45,.2)}
   html[data-tema=giorno] .hero .pill.light{background:var(--g-pulsante);color:#F4EDE0}
 }
+
+/* ============ Apertura: cerchi sottili ed etichette in vetro, come un'analisi del movimento.
+   Sono centrati sulla persona (--segni-x, --segni-y) e arrivano insieme ai testi. ============ */
+.hero-word .riga{display:block}
+.hero-segni{position:absolute;left:var(--segni-x,74%);top:var(--segni-y,42%);width:var(--segni-d,min(64vmin,640px));aspect-ratio:1;
+  transform:translate(-50%,-50%);z-index:-1;pointer-events:none;color:#fff}
+.hero-cerchi{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hero-cerchi *{fill:none;stroke:currentColor;stroke-opacity:.4;stroke-width:1;vector-effect:non-scaling-stroke}
+.etichetta{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);white-space:nowrap;font-size:14px;font-weight:500;
+  padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  backdrop-filter:blur(10px) saturate(140%);-webkit-backdrop-filter:blur(10px) saturate(140%)}
+.etichetta.e1{--x:6%;--y:57%}.etichetta.e2{--x:84%;--y:22%}.etichetta.e3{--x:22%;--y:78%}.etichetta.e4{--x:88%;--y:66%}
+.fx .hero:not(.pronto) .hero-segni{opacity:0}
+.fx .hero.pronto .hero-cerchi *{stroke-dasharray:1;stroke-dashoffset:1;animation:traccia 1.8s var(--ease) both}
+.fx .hero.pronto .hero-cerchi :nth-child(2){animation-delay:.15s}
+.fx .hero.pronto .hero-cerchi :nth-child(3){animation-delay:.3s}
+.fx .hero.pronto .hero-cerchi :nth-child(4){animation-delay:.45s}
+.fx .hero.pronto .etichetta{animation:etichetta 1s var(--ease) both}
+.fx .hero.pronto .e1{animation-delay:.7s}.fx .hero.pronto .e2{animation-delay:.9s}.fx .hero.pronto .e3{animation-delay:1.1s}.fx .hero.pronto .e4{animation-delay:1.3s}
+@keyframes etichetta{from{opacity:0;translate:0 12px;filter:blur(6px)}}
+@media (max-aspect-ratio:1/1){
+  .hero-segni{--segni-x:50%;--segni-y:44svh;--segni-d:min(86vw,54svh)}
+  .etichetta{font-size:12px;padding:6px 12px}
+}
+
+/* ============ Apertura chiara (fondo da studio): scritte scure e sottili, la frase attraversa la figura ============ */
+.hero.chiaro{color:#1F3A2D;--segni-x:56%;--segni-y:56%;--segni-d:min(78vmin,760px)}
+.hero.chiaro::before{background:linear-gradient(180deg,rgba(244,237,224,0) 50%,rgba(244,237,224,.8) 100%)}
+.hero.chiaro .hero-word{top:27%;padding:0 5vw;text-align:left;font-family:var(--sans);font-weight:200;text-transform:uppercase;
+  letter-spacing:-.01em;font-size:clamp(30px,6vw,96px);line-height:1.02;color:#1F3A2D}
+.hero.chiaro .hero-word .riga+.riga{text-align:right}
+.hero.chiaro h1,.hero.chiaro .tag{color:#1F3A2D}
+.hero.chiaro .tag{border-color:rgba(31,58,45,.3)}
+.hero.chiaro .hero-right p{color:rgba(31,58,45,.8)}
+.hero.chiaro .hero-strip{border-top-color:rgba(31,58,45,.25)}
+.hero.chiaro .pill.light{background:linear-gradient(135deg,#3F6F55,#1F3A2D);color:#F4EDE0}
+.hero.chiaro .hero-segni{color:#1F3A2D}
+.hero.chiaro .hero-cerchi *{stroke-opacity:.28}
+.hero.chiaro .etichetta{background:rgba(255,255,255,.5);border-color:rgba(31,58,45,.16)}
+.hero.chiaro .etichetta.e1{--x:20%;--y:50%}.hero.chiaro .etichetta.e2{--x:86%;--y:16%}.hero.chiaro .etichetta.e3{--x:84%;--y:58%}.hero.chiaro .etichetta.e4{--x:30%;--y:68%}
+body:has(.hero.chiaro) .nav:not(.chiara){color:#1F3A2D;background:rgba(255,255,255,.45);border-color:rgba(31,58,45,.12)}
+body:has(.hero.chiaro) .nav:not(.chiara) .brand img{filter:none}
+@media (max-aspect-ratio:1/1){
+  .hero.chiaro .hero-word{top:31svh;font-size:clamp(26px,8.6vw,64px)}
+  .hero.chiaro .hero-segni{--segni-y:48svh}
+  /* sotto il video chiaro i testi stanno sul crema anche di notte, come se lo studio continuasse */
+  .hero.chiaro{background:#F4EDE0}
+  .hero.chiaro .etichetta.e1{--x:12%;--y:50%}.hero.chiaro .etichetta.e2{--x:88%;--y:40%}
+  .hero.chiaro .etichetta.e3{--x:86%;--y:66%}.hero.chiaro .etichetta.e4{--x:20%;--y:76%}
+}

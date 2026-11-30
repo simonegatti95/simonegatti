@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/css/sito.css?v=1796050000">
-<script src="assets/js/tema.js?v=1796050000"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Hanken+Grotesk:wght@200;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/sito.css?v=1796052316">
+<script src="assets/js/tema.js?v=1796052316"></script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mi fa male il ginocchio quando faccio le scale: cosa posso fare?", "acceptedAnswer": {"@type": "Answer", "text": "Spesso il ginocchio lavora troppo perché le cosce e i fianchi sono deboli. Rinforzarli piano, con esercizi dosati su come stai quel giorno, toglie carico al ginocchio. Nel frattempo, in discesa scendi un gradino alla volta tenendoti al corrimano. Da provare oggi: Seduto, distendi una gamba davanti a te e tienila ferma tre secondi. Cinque volte per gamba."}}, {"@type": "Question", "name": "Come ritrovare l'equilibrio dopo i 60 anni?", "acceptedAnswer": {"@type": "Answer", "text": "L'equilibrio si allena a ogni età, come la forza. Servono piedi svegli, gambe forti e un po' di pratica ogni giorno, sempre vicino a un appoggio. In poche settimane molte persone si sentono più sicure a camminare fuori casa. Da provare oggi: Vicino a un muro, metti un piede davanti all'altro come su una linea e conta fino a dieci. Cambia piede."}}, {"@type": "Question", "name": "Camminare fa bene alla schiena?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, per la maggior parte delle persone camminare è uno dei movimenti migliori per la schiena: la muove senza schiacciarla. Meglio partire da tratti brevi, a passo comodo, magari nel verde, e allungare piano. Da provare oggi: Cammina dieci minuti all'aperto tenendo lo sguardo avanti e le braccia libere di oscillare."}}, {"@type": "Question", "name": "Quanto devo camminare al giorno per stare bene?", "acceptedAnswer": {"@type": "Answer", "text": "Non c'è un numero uguale per tutti. Conta di più muoversi ogni giorno che fare tanto una volta sola. Un buon punto di partenza sono dieci minuti, due o tre volte al giorno, da allungare quando ti senti pronto. Da provare oggi: Oggi fai due passeggiate da dieci minuti: una la mattina e una nel pomeriggio."}}, {"@type": "Question", "name": "Dopo la fisioterapia posso allenarmi?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito sì, ed è proprio il momento giusto. Quando la fisioterapia è finita, forza e sicurezza vanno ancora costruite per tornare alle tue attività. Il mio lavoro continua quello del fisioterapista, non lo sostituisce, e quando serve ci sentiamo. Da provare oggi: Porta al primo incontro i fogli della fisioterapia: partiamo da lì."}}, {"@type": "Question", "name": "Mio padre ha paura di cadere: come posso aiutarlo?", "acceptedAnswer": {"@type": "Answer", "text": "La paura di cadere spesso fa muovere meno, e muoversi meno rende più fragili. Il primo aiuto è far tornare la fiducia: gesti semplici, fatti vicino a un appoggio, con qualcuno accanto. Anche la casa conta: luci, tappeti, corrimano. Da provare oggi: Provate insieme i gesti della longevità qui sul sito, con calma, uno alla volta."}}]}</script>
 </head>
@@ -37,13 +37,33 @@
 
 <main>
   <!-- APERTURA: una parola enorme dietro, il titolo davanti, come una copertina -->
-  <section id="inizio" class="hero">
-    <!-- il video parte da solo; i testi arrivano quando la persona è nello squat (secondo in data-pronto) -->
-    <video class="hero-bg" muted playsinline autoplay preload="auto" poster="assets/img/apertura-inizio.jpg"
-      data-pronto="4.6" data-fermo="assets/img/apertura-fine.jpg" aria-hidden="true">
-      <source src="assets/video/apertura-9x16.mp4" type="video/mp4" media="(max-aspect-ratio: 3/4)">
-      <source src="assets/video/apertura-16x9.mp4" type="video/mp4">
+  <section id="inizio" class="hero chiaro">
+    <!-- il video parte da solo: una persona si rialza da terra; i testi arrivano quando è in piedi (secondo in data-pronto) -->
+    <video class="hero-bg" muted playsinline autoplay preload="auto" poster="assets/img/apertura-lei-inizio.jpg"
+      data-pronto="4.2" data-fermo="assets/img/apertura-lei-fine.jpg" aria-hidden="true">
+      <source src="assets/video/apertura-lei-9x16.mp4" type="video/mp4" media="(max-aspect-ratio: 3/4)">
+      <source src="assets/video/apertura-lei-16x9.mp4" type="video/mp4">
     </video>
+    <script>/* lei o lui, a caso a ogni visita (per vederne uno: ?persona=lei oppure ?persona=lui) */
+    (function () {
+      var chi = (location.search.match(/[?&]persona=(lei|lui)/) || [])[1] || (Math.random() < .5 ? 'lei' : 'lui');
+      if (chi === 'lei') return;
+      var v = document.currentScript.previousElementSibling;
+      v.poster = 'assets/img/apertura-lui-inizio.jpg';
+      v.dataset.fermo = 'assets/img/apertura-lui-fine.jpg';
+      v.dataset.pronto = '3.8';
+      [].forEach.call(v.querySelectorAll('source'), function (s) { s.src = s.getAttribute('src').replace('-lei-', '-lui-'); });
+      v.load();
+    })();</script>
+    <!-- cerchi sottili ed etichette in vetro: arrivano con i testi -->
+    <div class="hero-segni" aria-hidden="true">
+      <svg class="hero-cerchi" viewBox="0 0 1000 1000">
+        <circle cx="500" cy="500" r="190" pathLength="1"/><circle cx="500" cy="500" r="330" pathLength="1"/>
+        <circle cx="500" cy="500" r="470" pathLength="1"/><line x1="-300" y1="500" x2="1300" y2="500" pathLength="1"/>
+      </svg>
+      <span class="etichetta e1">Forza</span><span class="etichetta e2">Equilibrio</span>
+      <span class="etichetta e3">Respiro</span><span class="etichetta e4">Autonomia</span>
+    </div>
     <p class="hero-word">Il tuo cambiamento<br>inizia ora</p>
     <div class="hero-left">
       <p class="tag">Chinesiologo a Pietrasanta</p>
@@ -392,10 +412,10 @@
   <span>Muoviti fuori. Stai bene dentro.</span>
 </footer>
 
-<script src="assets/js/sito.js?v=1796050000"></script>
-<script src="assets/js/effetti.js?v=1796050000"></script>
-<script src="assets/js/gesti.js?v=1796050000"></script>
-<script src="assets/js/corpo.js?v=1796050000"></script>
-<script type="module" src="assets/js/corpo3d.js?v=1796050000"></script>
+<script src="assets/js/sito.js?v=1796052316"></script>
+<script src="assets/js/effetti.js?v=1796052316"></script>
+<script src="assets/js/gesti.js?v=1796052316"></script>
+<script src="assets/js/corpo.js?v=1796052316"></script>
+<script type="module" src="assets/js/corpo3d.js?v=1796052316"></script>
 </body>
 </html>
